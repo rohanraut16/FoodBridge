@@ -215,10 +215,6 @@ Stores donation details such as donor reference, food type, quantity, food condi
 
 FoodBridge is an academic web development project demonstrating role-based authentication, database integration, donation management, and coordination between donors, administrators, and NGOs.
 
-## 📄 License
 
-No license has been specified yet. Add a suitable `LICENSE` file if the project will be distributed or reused publicly.
-
----
 
 ### FoodBridge — Share Food. Support Communities. Reduce Waste. 
